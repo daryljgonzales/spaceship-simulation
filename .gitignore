@@ -1,0 +1,12 @@
+# Build output
+*.o
+*.obj
+*.exe
+*.out
+fleet
+
+# Visual Studio
+.vs/
+x64/
+Debug/
+Release/
